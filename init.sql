@@ -1,0 +1,6 @@
+CREATE TABLE IF NOT EXISTS tasks (
+  id UUID PRIMARY KEY,
+  task TEXT NOT NULL,
+  status VARCHAR(50) DEFAULT 'pending',
+  created_at TIMESTAMP DEFAULT NOW()
+);

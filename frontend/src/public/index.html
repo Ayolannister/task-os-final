@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Task System</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 700px;
+      margin: 40px auto;
+      padding: 0 20px;
+      background: #f5f5f5;
+    }
+    h1 { color: #333; }
+    input {
+      padding: 8px 12px;
+      width: 60%;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      font-size: 14px;
+    }
+    button {
+      padding: 8px 16px;
+      background: #4CAF50;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 14px;
+      margin-left: 8px;
+    }
+    button:hover { background: #45a049; }
+    ul { list-style: none; padding: 0; }
+    li {
+      background: white;
+      padding: 10px 16px;
+      margin: 6px 0;
+      border-radius: 4px;
+      border-left: 4px solid #ccc;
+      display: flex;
+      justify-content: space-between;
+    }
+    li.pending   { border-color: #f0ad4e; }
+    li.processing { border-color: #5bc0de; }
+    li.completed { border-color: #5cb85c; }
+    .status { font-size: 12px; text-transform: uppercase; font-weight: bold; color: #666; }
+  </style>
+</head>
+<body>
+  <h1>Task Processing System</h1>
+
+  <div>
+    <input id="taskInput" placeholder="Enter task description" />
+    <button onclick="createTask()">Create Task</button>
+  </div>
+
+  <h2>Tasks</h2>
+  <ul id="taskList"></ul>
+
+  <script src="app.js"></script>
+</body>
+</html>
